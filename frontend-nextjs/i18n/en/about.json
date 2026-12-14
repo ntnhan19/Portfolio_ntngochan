@@ -1,7 +1,7 @@
 {
-    "sectionLabel": "04. About",
+    "sectionLabel": "05. About",
     "title": "About Me",
-    "bio1": "I\u0027m a 4th-year Software Engineering student at {university} with a GPA of 3.34/4.0. I focus on developing modern Fullstack applications, blending robust system architecture with AI technologies to solve real-world problems.",
+    "bio1": "I'm a Software Engineering student at {university} (GPA 3.34/4.0) with IT Project Management internship experience at Digityze Asia. I focus on coordinating software delivery—aligning clients, BA, and Dev teams while applying a solid technical foundation.",
     "bio2": "My recent projects include a {cinema} utilizing Redis distributed locking, and an {ai} featuring semantic search with pgvector \u0026 ChromaDB.",
     "cinema": "real-time cinema booking system",
     "ai": "AI media analytics platform",

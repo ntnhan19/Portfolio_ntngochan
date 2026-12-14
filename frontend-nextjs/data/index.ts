@@ -1,5 +1,6 @@
 export {
   profile,
+  experiences,
   projects,
   certificates,
   activities,
@@ -10,4 +11,4 @@ export {
   devopsSkillGroup,
 } from "@/src/data/staticData";
 
-export type { Project, Certificate, Activity, TimelineItem, SkillCategory } from "@/src/data/staticData";
+export type { Experience, Project, Certificate, Activity, TimelineItem, SkillCategory } from "@/src/data/staticData";

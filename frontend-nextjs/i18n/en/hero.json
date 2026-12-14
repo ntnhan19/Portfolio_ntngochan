@@ -1,10 +1,10 @@
 {
-    "status": "Available for internship",
-    "greeting": "Hi, I\u0027m",
-    "role": "Fullstack Software Engineer - Web Systems \u0026 AI Integration",
+    "status": "Open to Fresher / Junior PM",
+    "greeting": "Hi, I'm",
+    "role": "Fresher / Junior IT Project Manager · Software Engineering",
     "gpa": "GPA 3.34 / 4.0",
-    "university": "HUTECH - Software Engineering - Year 4",
-    "description": "4th-year Software Engineering student at HUTECH. I am passionate about building scalable web systems and integrating AI features. My experience spans real-time processing with Redis, RAG pipelines, and designing decoupled AI workers with vector search (pgvector, ChromaDB).",
+    "university": "HUTECH - Software Engineering (2022 – 2026)",
+    "description": "Software Engineering student at HUTECH with hands-on IT Project Management internship experience at Digityze Asia and Fullstack/AI project delivery. Focused on bridging clients, BA, and Dev teams to keep projects on schedule and within scope.",
     "viewProjects": "View Projects",
     "getInTouch": "Get in touch",
     "openToWork": "open_to_work"

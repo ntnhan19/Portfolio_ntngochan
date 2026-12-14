@@ -1,9 +1,9 @@
 {
     "backHome": "Back to home",
-    "statusBadge": "Online - Ready to work",
+    "statusBadge": "Open to Fresher / Junior PM",
     "profile": {
-        "title": "Fullstack Developer Intern - PERN, React.js, FastAPI",
-        "bio": "Year 4 Software Engineering student at HUTECH with a solid foundation in Backend Development, built through academic projects and self-study.\n\n**Strengths:**\n- Building RESTful APIs with Node.js (Express)\n- Database schema design and query optimisation with PostgreSQL\n- Real-time communication with WebSocket / Socket.io\n- Working with AI/LLM: RAG pipelines, Vector Databases (Pinecone)\n\n**Goal:** Seeking a Backend Developer Internship at a tech company to gain hands-on experience with large-scale systems, microservices architecture, and best practices from senior engineers."
+        "title": "Fresher / Junior IT Project Manager · Software Engineering",
+        "bio": "Software Engineering student at HUTECH (2022–2026) with hands-on IT Project Management internship experience at Digityze Asia alongside Fullstack & AI project delivery.\n\n**Strengths:**\n- Project timeline management, to-do lists, and Kanban tracking in Notion\n- Preparing project paperwork: contracts, proposals, and payment requests\n- Direct client communication to handle complaints and new feature requests\n- Coordinating BA & Dev teams through weekly daily-sync meetings and controlling scope to avoid out-of-scope work\n- Technical background in web systems (Node.js, React, PostgreSQL, Redis, FastAPI) and AI/RAG pipelines\n\n**Goal:** Seeking a Fresher or Junior IT Project Manager role where I can bridge clients, BA, and engineering teams using both project coordination skills and technical understanding."
     },
     "stats": {
         "projects": "Featured Projects",
@@ -35,7 +35,7 @@
     },
     "timeline": {
         "title": "Career timeline",
-        "subtitle": "A single view of projects, certificates, awards, and activities in reverse chronological order",
+        "subtitle": "A single view of work experience, projects, certificates, awards, and activities in reverse chronological order",
         "cta": "View details →"
     },
     "hobbies": {
@@ -57,9 +57,9 @@
         ]
     },
     "cta": {
-        "title": "Ready to start the intern journey with your team!",
-        "desc": "I\u0027m looking for a {role} at tech companies, especially in AI/ML, real-time systems, and microservices.",
-        "role": "Fullstack Developer Intern",
+        "title": "Ready to contribute to your project delivery team!",
+        "desc": "I'm looking for a {role} opportunity where I can combine project management experience at Digityze Asia with my Software Engineering background.",
+        "role": "Fresher / Junior IT Project Manager",
         "contact": "Contact now",
         "cv": "Download CV"
     }

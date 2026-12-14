@@ -1,14 +1,14 @@
 {
-    "sectionLabel":  "05. Contact",
+    "sectionLabel":  "06. Contact",
     "title":  "Let\u0027s work together",
     "description":  "I\u0027m actively looking for a {role}. Have an opportunity? I\u0027d love to hear from you.",
-    "role":  "Full-Stack / Backend Developer Internship",
+    "role":  "Fresher / Junior IT Project Manager role",
     "sendEmail":  "Send me an email",
     "messageLinkedIn":  "Message on LinkedIn",
     "backHome":  "Back to home",
     "pageTitle":  "Contact",
     "pageTitleHighlight":  "me",
-    "pageDesc":  "Interesting project? Internship opportunity? Or just want to chat about tech? Get in touch!",
+    "pageDesc":  "Interesting project? Fresher / Junior PM opportunity? Or just want to connect? Get in touch!",
     "formTitle":  "Send a message",
     "formSubtitle":  "I\u0027ll reply within 24 hours",
     "successTitle":  "Message sent!",
@@ -23,7 +23,7 @@
                    "emailPlaceholder":  "email@example.com",
                    "subject":  "Subject",
                    "subjectPlaceholder":  "Choose a subject",
-                   "subjectInternship":  "Internship opportunity",
+                   "subjectInternship":  "Job / PM opportunity",
                    "subjectProject":  "Project collaboration",
                    "subjectQuestion":  "Technical question",
                    "subjectOther":  "Other",
@@ -63,11 +63,11 @@
                               },
                               {
                                   "q":  "What position are you looking for?",
-                                  "a":  "Backend Developer Intern or Junior Backend Developer."
+                                  "a":  "Fresher or Junior IT Project Manager (with a Software Engineering background)."
                               },
                               {
                                   "q":  "What are your main skills?",
-                                  "a":  "Node.js, Next.js, PostgreSQL, Redis, FastAPI, Docker, and AI/ML tools."
+                                  "a":  "Notion timeline & Kanban tracking, project paperwork, client communication, scope control, plus technical literacy in Node.js, Next.js, PostgreSQL, FastAPI, and AI/RAG."
                               }
                           ]
             }

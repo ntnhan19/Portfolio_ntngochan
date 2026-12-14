@@ -1,7 +1,8 @@
 'use client';
 
-import { profile, certificates, skillCategories } from '@/data';
+import { profile, experiences, certificates, skillCategories } from '@/data';
 import Link from 'next/link';
+import { ExperienceList } from '@/src/components/experience/ExperienceList';
 import {
     ArrowLeft, Mail, Github, Linkedin,
     Award, Trophy, Calendar, ExternalLink,
@@ -160,13 +161,31 @@ export default function AboutPage() {
                 </div>
             </section>
 
-            {/* ── SKILLS ───────────────────────────────────── */}
-            <section id="skills" style={{ background: 'var(--bg-subtle)', borderBottom: '1px solid var(--border)', paddingTop: '5rem', paddingBottom: '5rem' }}>
+            {/* ── WORK EXPERIENCE ──────────────────────────── */}
+            <section id="experience" style={{ background: 'var(--bg-subtle)', borderBottom: '1px solid var(--border)', paddingTop: '5rem', paddingBottom: '5rem' }}>
                 <div className="max-w-6xl mx-auto px-6">
                     <motion.div initial="hidden" whileInView="visible" viewport={{ once: true }} variants={stagger} className="mb-10">
                         <motion.span variants={fadeInUp}
                             style={{ fontFamily: 'var(--font-mono)', fontSize: '0.68rem', fontWeight: 500, letterSpacing: '0.14em', textTransform: 'uppercase', color: 'var(--accent-mid)', display: 'block', marginBottom: '0.5rem' }}>
-                            02. {t('aboutPage.skills.title')}
+                            02. {t('experience.title')}
+                        </motion.span>
+                        <motion.h2 variants={fadeInUp}
+                            style={{ fontFamily: 'var(--font-display)', fontSize: 'clamp(1.6rem, 3vw, 2.2rem)', fontWeight: 700, letterSpacing: '-0.02em', color: 'var(--text-primary)' }}>
+                            {t('experience.subtitle')}
+                        </motion.h2>
+                    </motion.div>
+
+                    <ExperienceList items={experiences} />
+                </div>
+            </section>
+
+            {/* ── SKILLS ───────────────────────────────────── */}
+            <section id="skills" style={{ background: 'var(--bg-base)', borderBottom: '1px solid var(--border)', paddingTop: '5rem', paddingBottom: '5rem' }}>
+                <div className="max-w-6xl mx-auto px-6">
+                    <motion.div initial="hidden" whileInView="visible" viewport={{ once: true }} variants={stagger} className="mb-10">
+                        <motion.span variants={fadeInUp}
+                            style={{ fontFamily: 'var(--font-mono)', fontSize: '0.68rem', fontWeight: 500, letterSpacing: '0.14em', textTransform: 'uppercase', color: 'var(--accent-mid)', display: 'block', marginBottom: '0.5rem' }}>
+                            03. {t('aboutPage.skills.title')}
                         </motion.span>
                         <motion.h2 variants={fadeInUp}
                             style={{ fontFamily: 'var(--font-display)', fontSize: 'clamp(1.6rem, 3vw, 2.2rem)', fontWeight: 700, letterSpacing: '-0.02em', color: 'var(--text-primary)' }}>
@@ -218,7 +237,7 @@ export default function AboutPage() {
             </section>
 
             {/* ── EDUCATION ────────────────────────────────── */}
-            <section style={{ background: 'var(--bg-base)', borderBottom: '1px solid var(--border)', paddingTop: '5rem', paddingBottom: '5rem' }}>
+            <section style={{ background: 'var(--bg-subtle)', borderBottom: '1px solid var(--border)', paddingTop: '5rem', paddingBottom: '5rem' }}>
                 <div className="max-w-6xl mx-auto px-6">
                     <motion.div
                         initial={{ opacity: 0, y: 20 }}
@@ -251,11 +270,11 @@ export default function AboutPage() {
             </section>
 
             {/* ── CERTIFICATES & AWARDS ────────────────────── */}
-            <section style={{ background: 'var(--bg-subtle)', borderBottom: '1px solid var(--border)', paddingTop: '5rem', paddingBottom: '5rem' }}>
+            <section style={{ background: 'var(--bg-base)', borderBottom: '1px solid var(--border)', paddingTop: '5rem', paddingBottom: '5rem' }}>
                 <div className="max-w-6xl mx-auto px-6">
                     <motion.div initial="hidden" whileInView="visible" viewport={{ once: true }} variants={stagger} className="mb-10">
                         <motion.span variants={fadeInUp} style={{ fontFamily: 'var(--font-mono)', fontSize: '0.68rem', fontWeight: 500, letterSpacing: '0.14em', textTransform: 'uppercase', color: 'var(--accent-mid)', display: 'block', marginBottom: '0.5rem' }}>
-                            03. {t('aboutPage.certificates.title')}
+                            04. {t('aboutPage.certificates.title')}
                         </motion.span>
                         <motion.h2 variants={fadeInUp} style={{ fontFamily: 'var(--font-display)', fontSize: 'clamp(1.6rem, 3vw, 2.2rem)', fontWeight: 700, letterSpacing: '-0.02em', color: 'var(--text-primary)' }}>
                             {t('aboutPage.certificates.subtitle')}
@@ -318,11 +337,11 @@ export default function AboutPage() {
             </section>
 
             {/* ── HOBBIES & ACTIVITIES ─────────────────────── */}
-            <section style={{ background: 'var(--bg-base)', borderBottom: '1px solid var(--border)', paddingTop: '5rem', paddingBottom: '5rem' }}>
+            <section style={{ background: 'var(--bg-subtle)', borderBottom: '1px solid var(--border)', paddingTop: '5rem', paddingBottom: '5rem' }}>
                 <div className="max-w-6xl mx-auto px-6">
                     <motion.div initial="hidden" whileInView="visible" viewport={{ once: true }} variants={stagger} className="mb-10">
                         <motion.span variants={fadeInUp} style={{ fontFamily: 'var(--font-mono)', fontSize: '0.68rem', fontWeight: 500, letterSpacing: '0.14em', textTransform: 'uppercase', color: 'var(--accent-mid)', display: 'block', marginBottom: '0.5rem' }}>
-                            04. {t('aboutPage.timeline.title')}
+                            05. {t('aboutPage.timeline.title')}
                         </motion.span>
                         <motion.h2 variants={fadeInUp} style={{ fontFamily: 'var(--font-display)', fontSize: 'clamp(1.6rem, 3vw, 2.2rem)', fontWeight: 700, letterSpacing: '-0.02em', color: 'var(--text-primary)' }}>
                             {t('aboutPage.timeline.subtitle')}
@@ -333,7 +352,7 @@ export default function AboutPage() {
 
                     <motion.div initial="hidden" whileInView="visible" viewport={{ once: true }} variants={stagger} className="mt-16 mb-8">
                         <motion.span variants={fadeInUp} style={{ fontFamily: 'var(--font-mono)', fontSize: '0.68rem', fontWeight: 500, letterSpacing: '0.14em', textTransform: 'uppercase', color: 'var(--accent-mid)', display: 'block', marginBottom: '0.5rem' }}>
-                            05. {t('aboutPage.hobbies.title')}
+                            06. {t('aboutPage.hobbies.title')}
                         </motion.span>
                         <motion.h3 variants={fadeInUp} style={{ fontFamily: 'var(--font-display)', fontSize: 'clamp(1.35rem, 2.4vw, 1.8rem)', fontWeight: 700, letterSpacing: '-0.02em', color: 'var(--text-primary)' }}>
                             {t('aboutPage.hobbies.subtitle')}
@@ -370,7 +389,7 @@ export default function AboutPage() {
             </section>
 
             {/* ── CTA ──────────────────────────────────────── */}
-            <section style={{ background: 'var(--bg-subtle)', paddingTop: '5rem', paddingBottom: '5rem' }}>
+            <section style={{ background: 'var(--bg-base)', paddingTop: '5rem', paddingBottom: '5rem' }}>
                 <div className="max-w-3xl mx-auto px-6 text-center">
                     <motion.div
                         initial={{ opacity: 0, y: 24 }}

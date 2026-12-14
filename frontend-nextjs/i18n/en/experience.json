@@ -1,0 +1,21 @@
+{
+    "sectionLabel": "02. Experience",
+    "title": "Work Experience",
+    "subtitle": "Practical experience coordinating projects, documentation, clients, and cross-functional teams.",
+    "items": {
+        "digityze-asia": {
+            "role": "IT Project Management Intern",
+            "company": "Digityze Asia",
+            "period": "Aug – Oct 2026",
+            "duration": "2 months",
+            "summary": "Supported project coordination, commercial paperwork, client communication, and delivery tracking alongside BA and Development teams.",
+            "responsibilities": [
+                "Prepared project paperwork including contracts, proposals, and payment requests.",
+                "Managed project timelines in Notion, building to-do lists and Kanban boards to track task execution.",
+                "Worked directly with clients to resolve complaints and handle new proposals or change requests.",
+                "Collaborated with BA and Dev teams and conducted weekly daily-sync meetings to monitor project progress.",
+                "Monitored project scope against agreed requirements to prevent out-of-scope work."
+            ]
+        }
+    }
+}

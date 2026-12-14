@@ -1,6 +1,9 @@
 'use client';
 
-import { profile, projects, certificates, coreStackSkills, homepageSkillGroups, devopsSkillGroup } from '@/data';
+import { Mascot } from '@/src/components/ui/Mascot';
+
+import { profile, experiences, projects, certificates, coreStackSkills, homepageSkillGroups, devopsSkillGroup } from '@/data';
+import { ExperienceList } from '@/src/components/experience/ExperienceList';
 import { ProjectCard } from '@/src/components/projects/ProjectCard';
 import { ThemeToggle } from '@/src/components/ui/ThemeToggle';
 import { LanguageToggle } from '@/src/components/ui/LanguageToggle';
@@ -56,6 +59,7 @@ export default function Portfolio() {
   /* ── Nav links (built here so labels are translated) ── */
   const navLinks = [
     { label: t('nav.home'), href: '#home' },
+    { label: t('nav.experience'), href: '#experience' },
     { label: t('nav.projects'), href: '#projects' },
     { label: t('nav.skills'), href: '#skills' },
     { label: t('nav.about'), href: '#about' },
@@ -255,14 +259,14 @@ export default function Portfolio() {
               </motion.div>
             </motion.div>
 
-            {/* ── RIGHT: Photo ── */}
+            {/* ── RIGHT: Photo + Mascot ── */}
             <motion.div
               initial={{ opacity: 0, y: 24 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.7, delay: 0.15, ease: [0.22, 1, 0.36, 1] }}
               className="hidden lg:block"
             >
-              <div className="relative flex flex-col items-center md:items-end">
+              <div className="relative flex flex-col items-center md:items-end gap-4">
                 <div className="relative overflow-visible w-full aspect-[4/5] max-h-[500px] rounded-2xl border border-slate-200 dark:border-slate-800"
                   style={{ background: 'var(--surface-raised)' }}>
                   <img
@@ -283,6 +287,19 @@ export default function Portfolio() {
                       {t('hero.openToWork')}
                     </span>
                   </div>
+                </div>
+
+                {/* Interactive mascot — follows cursor, reacts on click */}
+                <div className="flex flex-col items-center gap-1 mt-6">
+                  <Mascot
+                    directions={profile.mascot_directions}
+                    reactions={profile.mascot_reactions}
+                    size={140}
+                    label="Han's chibi mascot"
+                  />
+                  <p style={{ fontSize: '0.65rem', color: 'var(--text-muted)', fontFamily: 'var(--font-mono)', letterSpacing: '0.08em' }}>
+                    click me ✌️
+                  </p>
                 </div>
               </div>
             </motion.div>
@@ -311,9 +328,28 @@ export default function Portfolio() {
       </section>
 
       {/* ═══════════════════════════════════════
+          EXPERIENCE SECTION
+      ═══════════════════════════════════════ */}
+      <section id="experience" className="section-gap" style={{ background: 'var(--bg-subtle)' }}>
+        <div className="max-w-6xl mx-auto px-6">
+          <motion.div initial="hidden" whileInView="visible" viewport={{ once: true, margin: '-80px' }} variants={stagger} className="mb-10">
+            <motion.span variants={fadeUp} className="section-label block mb-3">{t('experience.sectionLabel')}</motion.span>
+            <motion.h2 variants={fadeUp} className="text-section-heading mb-2" style={{ color: 'var(--text-primary)' }}>
+              {t('experience.title')}
+            </motion.h2>
+            <motion.p variants={fadeUp} className="text-sm max-w-2xl" style={{ color: 'var(--text-secondary)', lineHeight: 1.65 }}>
+              {t('experience.subtitle')}
+            </motion.p>
+          </motion.div>
+
+          <ExperienceList items={experiences} />
+        </div>
+      </section>
+
+      {/* ═══════════════════════════════════════
           PROJECTS SECTION
       ═══════════════════════════════════════ */}
-      <section id="projects" className="section-gap" style={{ background: 'var(--bg-subtle)' }}>
+      <section id="projects" className="section-gap" style={{ background: 'var(--bg-base)' }}>
         <div className="max-w-6xl mx-auto px-6">
 
           {/* Header */}
@@ -356,7 +392,7 @@ export default function Portfolio() {
       {/* ═══════════════════════════════════════
           SKILLS SECTION
       ═══════════════════════════════════════ */}
-      <section id="skills" className="section-gap" style={{ background: 'var(--bg-base)' }}>
+      <section id="skills" className="section-gap" style={{ background: 'var(--bg-subtle)' }}>
         <div className="max-w-6xl mx-auto px-6">
           <motion.div initial="hidden" whileInView="visible" viewport={{ once: true, margin: '-80px' }} variants={stagger} className="mb-10">
             <motion.span variants={fadeUp} className="section-label block mb-3">{t('skills.sectionLabel')}</motion.span>
@@ -539,7 +575,7 @@ export default function Portfolio() {
           ABOUT SECTION
       ═══════════════════════════════════════ */}
       {!isRecruiterMode && (
-        <section id="about" className="section-gap" style={{ background: 'var(--bg-subtle)' }}>
+        <section id="about" className="section-gap" style={{ background: 'var(--bg-base)' }}>
           <div className="max-w-6xl mx-auto px-6">
             <motion.div initial="hidden" whileInView="visible" viewport={{ once: true }} variants={stagger} className="mb-10">
               <motion.span variants={fadeUp} className="section-label block mb-3">{t('about.sectionLabel')}</motion.span>

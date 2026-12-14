@@ -50,11 +50,22 @@ export interface Activity {
   image_url: string;
 }
 
+export interface Experience {
+  id: string;
+  role: string;
+  company: string;
+  period: string;
+  duration: string;
+  summary: string;
+  responsibilities: string[];
+  tools: string[];
+}
+
 export interface TimelineItem {
   id: number;
   date: string;
   year: number;
-  type: "project" | "award" | "activity" | "cert";
+  type: "experience" | "project" | "award" | "activity" | "cert";
   title: string;
   subtitle: string;
   description: string;
@@ -90,23 +101,48 @@ export const profile = {
   display_name_vi: "Ngọc Hân",
   display_name_en: "Han Nguyen",
   navbar_brand: "nghan.",
-  title: "Fullstack Developer Intern - PERN, React.js, FastAPI",
-  bio: `Year 4 Software Engineering student at HUTECH with a solid foundation in Backend Development, built through academic projects and self-study.
+  title: "Fresher / Junior IT Project Manager · Software Engineering",
+  bio: `Software Engineering student at HUTECH (2022–2026) with practical IT Project Management internship experience at Digityze Asia and hands-on Fullstack & AI project delivery.
 
 **Strengths:**
-- Building RESTful APIs with Node.js (Express)
-- Database schema design and query optimisation with PostgreSQL
-- Real-time communication with WebSocket / Socket.io
-- Working with AI/LLM: RAG pipelines, Vector Databases (Pinecone)
+- Project coordination, timeline tracking, and Kanban task management in Notion
+- Preparing project paperwork: contracts, proposals, and payment requests
+- Direct client communication to resolve complaints and manage new requests
+- Cross-functional collaboration with BA & Dev teams and scope monitoring to prevent out-of-scope work
+- Technical literacy in web systems (PERN, FastAPI, PostgreSQL, Redis) and AI/RAG pipelines
 
-**Goal:** Seeking a Backend Developer Internship at a tech company to gain hands-on experience with large-scale systems, microservices architecture, and best practices from senior engineers.`,
+**Goal:** Seeking a Fresher or Junior IT Project Manager position where I can combine project coordination experience with my Software Engineering background to help teams deliver on time and within scope.`,
   email: "ngochanpt2018@gmail.com",
   github: "https://github.com/ntnhan19",
   linkedin: "https://linkedin.com/in/nguyentranngochan",
   avatar: `${BASE_PATH}/images/avatar.jpg`,
   avatar_hero: `${BASE_PATH}/images/ava_hero.jpg`,
   avatar_about: `${BASE_PATH}/images/ava_about.jpg`,
+  mascot_directions: `${BASE_PATH}/mascots/han-directions.webp`,
+  mascot_reactions: `${BASE_PATH}/mascots/han-reactions.webp`,
 };
+
+// ─── WORK EXPERIENCE ──────────────────────────────────────
+
+export const experiences: Experience[] = [
+  {
+    id: "digityze-asia",
+    role: "IT Project Management Intern",
+    company: "Digityze Asia",
+    period: "Aug – Oct 2026",
+    duration: "2 months",
+    summary:
+      "Supported end-to-end project coordination, documentation, client communication, and progress tracking alongside BA and Development teams.",
+    responsibilities: [
+      "Prepared project paperwork including contracts, proposals, and payment requests.",
+      "Managed project timelines in Notion, creating to-do lists and Kanban boards to track task execution.",
+      "Worked directly with clients to resolve complaints and address new proposals or change requests.",
+      "Collaborated with BA and Dev teams and ran weekly daily-sync meetings to follow up on project progress.",
+      "Monitored project scope against agreed requirements to prevent out-of-scope creep.",
+    ],
+    tools: ["Notion", "Kanban", "Microsoft Word", "Microsoft Excel", "PowerPoint"],
+  },
+];
 
 // ─── PROJECTS ─────────────────────────────────────────────
 
@@ -234,6 +270,17 @@ export const activities: Activity[] = [
 
 // ─── DERIVED ──────────────────────────────────────────────
 export const timelineData = ([
+  {
+    id: 12,
+    date: "Aug - Oct 2026",
+    year: 2026,
+    type: "experience",
+    title: "IT Project Management Intern — Digityze Asia",
+    subtitle: "2 months · IT Project Management",
+    description:
+      "Prepared project paperwork (contracts, proposals, payment requests), managed timelines and Kanban tracking in Notion, worked directly with clients on complaints and new proposals, coordinated with BA & Dev teams via weekly daily-sync meetings, and monitored scope to prevent out-of-scope work.",
+    tags: ["Notion", "Kanban", "Scope Tracking", "Client Comm", "MS Office"],
+  },
   {
     id: 11,
     date: "Apr - Jul 2026",

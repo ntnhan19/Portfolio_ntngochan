@@ -1,0 +1,21 @@
+{
+    "sectionLabel": "02. Kinh nghiệm",
+    "title": "Kinh nghiệm làm việc",
+    "subtitle": "Kinh nghiệm thực tế trong điều phối dự án, chuẩn bị tài liệu, làm việc với khách hàng và các team liên phòng ban.",
+    "items": {
+        "digityze-asia": {
+            "role": "Thực tập sinh Quản lý Dự án IT (IT PM Intern)",
+            "company": "Digityze Asia",
+            "period": "Tháng 8 – Tháng 10, 2026",
+            "duration": "2 tháng",
+            "summary": "Tham gia điều phối dự án, soạn thảo tài liệu nghiệp vụ, làm việc trực tiếp với khách hàng và theo dõi tiến độ cùng đội ngũ BA và Dev.",
+            "responsibilities": [
+                "Soạn thảo các giấy tờ, hồ sơ dự án như hợp đồng, proposal, đề nghị thanh toán...",
+                "Quản lý timeline dự án bằng Notion, lên to-do list và đưa vào bảng Kanban để theo dõi tiến độ.",
+                "Làm việc trực tiếp với khách hàng để giải quyết các khiếu nại (complaints) và tiếp nhận đề xuất mới.",
+                "Phối hợp làm việc cùng team BA và Dev; tổ chức họp daily mỗi tuần để theo dõi tiến độ dự án.",
+                "Theo dõi phạm vi dự án nhằm kiểm soát và tránh phát sinh ngoài phạm vi (out of scope)."
+            ]
+        }
+    }
+}

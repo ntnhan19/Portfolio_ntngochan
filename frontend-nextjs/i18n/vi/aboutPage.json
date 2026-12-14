@@ -1,9 +1,9 @@
 {
     "backHome": "Quay lại trang chủ",
-    "statusBadge": "Online - Sẵn sàng hợp tác",
+    "statusBadge": "Sẵn sàng vị trí Fresher / Junior PM",
     "profile": {
-        "title": "Thực tập sinh Fullstack Developer - PERN, React.js, FastAPI",
-        "bio": "Sinh viên năm 4 ngành Kỹ thuật Phần mềm tại HUTECH với nền tảng vững chắc về Backend Development, được xây dựng qua các đồ án môn học và tự học.\n\n**Điểm mạnh:**\n- Xây dựng RESTful API với Node.js (Express)\n- Thiết kế schema CSDL và tối ưu hóa truy vấn với PostgreSQL\n- Giao tiếp thời gian thực với WebSocket / Socket.io\n- Làm việc với AI/LLM: Kiến trúc RAG, Vector Databases (Pinecone)\n\n**Mục tiêu:** Tìm kiếm vị trí Thực tập sinh Backend/Fullstack tại một công ty công nghệ để tích lũy kinh nghiệm thực tế với các hệ thống lớn, kiến trúc microservices và học hỏi những best practices từ các anh chị đi trước."
+        "title": "Fresher / Junior IT Project Manager · Nền tảng Kỹ thuật Phần mềm",
+        "bio": "Sinh viên Kỹ thuật Phần mềm tại HUTECH (2022–2026) với kinh nghiệm thực tập vị trí IT Project Management tại Digityze Asia cùng nền tảng trực tiếp xây dựng các dự án Fullstack và AI.\n\n**Điểm mạnh:**\n- Quản lý timeline dự án, lên to-do list và theo dõi công việc qua bảng Kanban trên Notion\n- Soạn thảo tài liệu dự án: hợp đồng, proposal, đề nghị thanh toán\n- Làm việc trực tiếp với khách hàng để giải quyết khiếu nại và tiếp nhận đề xuất mới\n- Phối hợp team BA & Dev qua họp daily hằng tuần và kiểm soát phạm vi tránh out of scope\n- Hiểu biết kỹ thuật về hệ thống web (Node.js, React, PostgreSQL, Redis, FastAPI) và AI/RAG\n\n**Mục tiêu:** Tìm kiếm vị trí Fresher hoặc Junior IT Project Manager để kết nối hiệu quả giữa khách hàng, BA và đội ngũ kỹ thuật, đảm bảo dự án đúng tiến độ và phạm vi."
     },
     "stats": {
         "projects": "Dự án nổi bật",
@@ -35,7 +35,7 @@
     },
     "timeline": {
         "title": "Hành trình phát triển",
-        "subtitle": "Tổng hợp dự án, chứng chỉ, giải thưởng và hoạt động nổi bật theo dòng thời gian",
+        "subtitle": "Tổng hợp kinh nghiệm làm việc, dự án, chứng chỉ, giải thưởng và hoạt động nổi bật theo dòng thời gian",
         "cta": "Xem chi tiết →"
     },
     "hobbies": {
@@ -57,9 +57,9 @@
         ]
     },
     "cta": {
-        "title": "Sẵn sàng bắt đầu hành trình Intern cùng team!",
-        "desc": "Mình đang tìm kiếm cơ hội {role} tại các công ty công nghệ, đặc biệt trong lĩnh vực AI/ML, hệ thống real-time và microservices.",
-        "role": "Fullstack Developer Intern",
+        "title": "Sẵn sàng đồng hành cùng đội ngũ triển khai dự án!",
+        "desc": "Mình đang tìm kiếm cơ hội {role} để kết hợp kinh nghiệm điều phối dự án tại Digityze Asia cùng nền tảng Kỹ thuật Phần mềm.",
+        "role": "Fresher / Junior IT Project Manager",
         "contact": "Liên hệ ngay",
         "cv": "Tải CV"
     }

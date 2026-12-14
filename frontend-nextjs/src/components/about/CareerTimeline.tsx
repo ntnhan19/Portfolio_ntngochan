@@ -2,7 +2,7 @@
 
 import { motion } from "framer-motion";
 import Link from "next/link";
-import { Award, Briefcase, Heart, Trophy, ChevronDown } from "lucide-react";
+import { Award, Briefcase, FolderGit2, Heart, Trophy, ChevronDown } from "lucide-react";
 import { useState } from "react";
 
 import { timelineData } from "@/data";
@@ -15,8 +15,12 @@ interface CareerTimelineProps {
 }
 
 const typeConfig = {
-    project: {
+    experience: {
         icon: Briefcase,
+        colorVar: "--accent",
+    },
+    project: {
+        icon: FolderGit2,
         colorVar: "--success",
     },
     award: {
@@ -136,7 +140,7 @@ export default function CareerTimeline({
 }: CareerTimelineProps) {
     const { t } = useLocale();
     const [showAll, setShowAll] = useState(false);
-    const displayItems = showAll ? items : items.slice(-5);
+    const displayItems = showAll ? items : items.slice(0, 5);
     const hasMore = items.length > 5;
     return (
         <div className="relative">

@@ -9,23 +9,24 @@ const basePath =
 
 export const metadata: Metadata = {
   title: {
-    default: "Han Nguyen — Fullstack Developer",
+    default: "Han Nguyen — IT Project Manager & Software Engineering",
     template: "%s | Han Nguyen",
   },
   description:
-    "Fullstack Developer (intern) — PERN Stack, Next.js, FastAPI. Building real-world web apps with real-time features and AI integrations. HUTECH Software Engineering, Year 4.",
+    "Fresher / Junior IT Project Manager with IT PM internship experience at Digityze Asia and a Software Engineering background (HUTECH, 2022–2026).",
   keywords: [
-    "fullstack developer",
-    "backend developer",
-    "intern",
-    "PERN stack",
+    "IT project manager",
+    "junior project manager",
+    "fresher project manager",
+    "project coordinator",
+    "Notion",
+    "Kanban",
+    "software engineering",
     "React",
     "Node.js",
     "PostgreSQL",
     "Next.js",
-    "TypeScript",
     "FastAPI",
-    "Python",
     "Ho Chi Minh City",
     "HUTECH",
     "Han Nguyen",
@@ -39,10 +40,10 @@ export const metadata: Metadata = {
     type: "website",
     locale: "vi_VN",
     url: "https://ntnhan19.github.io/Portfolio_ntngochan/",
-    siteName: "Han Nguyen - Fullstack Developer",
-    title: "Han Nguyen - Fullstack Developer",
+    siteName: "Han Nguyen — IT Project Manager",
+    title: "Han Nguyen — IT Project Manager",
     description:
-      "PERN Stack, Next.js, FastAPI, RAG - building scalable web apps and AI-powered tools.",
+      "Fresher / Junior IT Project Manager with Digityze Asia internship experience and Software Engineering foundation.",
     images: [
       {
         url: "https://ntnhan19.github.io/Portfolio_ntngochan/og-image.png",
@@ -54,8 +55,8 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Han Nguyen - Fullstack Developer",
-    description: "PERN Stack, Next.js, FastAPI, AI/RAG",
+    title: "Han Nguyen — IT Project Manager",
+    description: "Fresher / Junior IT Project Manager · Software Engineering Background",
   },
   robots: { index: true, follow: true },
   category: "technology",
@@ -118,9 +119,9 @@ export default function RootLayout({
               sameAs: [
                 "https://github.com/ntnhan19",
               ],
-              jobTitle: "Fullstack Developer",
+              jobTitle: "Fresher / Junior IT Project Manager",
               description:
-                "Fullstack Developer intern - PERN Stack, Next.js, FastAPI. HUTECH Software Engineering Year 4, GPA 3.34/4.0.",
+                "IT Project Management Intern experience at Digityze Asia and Software Engineering student at HUTECH (2022–2026), GPA 3.34/4.0.",
               alumniOf: {
                 "@type": "CollegeOrUniversity",
                 name: "HUTECH University",

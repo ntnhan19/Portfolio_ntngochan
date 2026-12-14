@@ -12,6 +12,12 @@
     "2": { "name": "A Complete Tet — A Whole Spring 2025", "role": "Volunteer — Faculty of IT Student Association", "description": "Packed 500+ Tet gift packages for low-income families in Ho Chi Minh City. 50+ volunteers over 2 consecutive days." }
   },
   "timeline": {
+    "12": {
+      "date": "Aug – Oct 2026",
+      "title": "IT Project Management Intern — Digityze Asia",
+      "subtitle": "2 months · IT Project Management",
+      "description": "Prepared contracts, proposals, and payment requests; managed project timelines and Kanban boards in Notion; worked directly with clients on complaints and new requests; coordinated with BA & Dev teams through weekly daily-sync meetings; and monitored scope to avoid out-of-scope work."
+    },
     "1": { "date": "Semester 1 / 2025", "description": "Cinema ticket booking system solving the concurrent seat selection problem. Implemented database transactions for atomic reservation and time-limited locks, Socket.io for real-time seat-map sync across all clients, VNPay sandbox for payment, and Node-Cron for daily TMDB data sync." },
     "2": { "date": "Jan 2025", "description": "Packed 500+ Tet gift packages for low-income families in Ho Chi Minh City. 50+ volunteers over 2 consecutive days." },
     "3": { "date": "2024", "description": "Recognised for academic performance, leadership, volunteering, and all-round student contribution at faculty level." },

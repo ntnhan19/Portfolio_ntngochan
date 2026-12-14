@@ -1,14 +1,14 @@
 {
-    "sectionLabel":  "05. Liên hệ",
+    "sectionLabel":  "06. Liên hệ",
     "title":  "Hãy cùng hợp tác",
     "description":  "Mình đang tìm kiếm {role}. Có cơ hội? Rất mong được nghe từ bạn.",
-    "role":  "vị trí Intern Fullstack / Backend Developer",
+    "role":  "vị trí Fresher / Junior IT Project Manager",
     "sendEmail":  "Gửi email cho mình",
     "messageLinkedIn":  "Nhắn tin LinkedIn",
     "backHome":  "Quay lại trang chủ",
     "pageTitle":  "Liên hệ",
     "pageTitleHighlight":  "với mình",
-    "pageDesc":  "Có dự án thú vị? Cơ hội thực tập? Hoặc chỉ muốn chat về công nghệ? Hãy liên hệ!",
+    "pageDesc":  "Có dự án thú vị? Cơ hội vị trí Fresher / Junior PM? Hoặc chỉ muốn kết nối? Hãy liên hệ!",
     "formTitle":  "Gửi tin nhắn",
     "formSubtitle":  "Mình sẽ phản hồi trong vòng 24 giờ",
     "successTitle":  "Gửi thành công!",
@@ -23,7 +23,7 @@
                    "emailPlaceholder":  "email@example.com",
                    "subject":  "Chủ đề",
                    "subjectPlaceholder":  "Chọn chủ đề",
-                   "subjectInternship":  "Cơ hội thực tập",
+                   "subjectInternship":  "Cơ hội tuyển dụng / PM",
                    "subjectProject":  "Hợp tác dự án",
                    "subjectQuestion":  "Câu hỏi kỹ thuật",
                    "subjectOther":  "Khác",
@@ -63,11 +63,11 @@
                               },
                               {
                                   "q":  "Bạn đang tìm kiếm vị trí gì?",
-                                  "a":  "Backend Developer Intern hoặc Junior Backend Developer."
+                                  "a":  "Fresher hoặc Junior IT Project Manager (kết hợp nền tảng Kỹ thuật Phần mềm)."
                               },
                               {
                                   "q":  "Kỹ năng chính của bạn là gì?",
-                                  "a":  "Node.js, Next.js, PostgreSQL, Redis, FastAPI, Docker và các công cụ AI/ML."
+                                  "a":  "Quản lý timeline & Kanban bằng Notion, soạn tài liệu dự án, làm việc với khách hàng, kiểm soát scope, cùng nền tảng kỹ thuật Node.js, Next.js, PostgreSQL, FastAPI và AI/RAG."
                               }
                           ]
             }

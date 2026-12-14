@@ -5,6 +5,7 @@ import React, { createContext, useContext, useEffect, useCallback, useSyncExtern
 // EN Namespaces
 import navEn from '@/i18n/en/nav.json';
 import heroEn from '@/i18n/en/hero.json';
+import experienceEn from '@/i18n/en/experience.json';
 import projectsEn from '@/i18n/en/projects.json';
 import skillsEn from '@/i18n/en/skills.json';
 import aboutEn from '@/i18n/en/about.json';
@@ -18,6 +19,7 @@ import aboutDataEn from '@/i18n/en/aboutData.json';
 // VI Namespaces
 import navVi from '@/i18n/vi/nav.json';
 import heroVi from '@/i18n/vi/hero.json';
+import experienceVi from '@/i18n/vi/experience.json';
 import projectsVi from '@/i18n/vi/projects.json';
 import skillsVi from '@/i18n/vi/skills.json';
 import aboutVi from '@/i18n/vi/about.json';
@@ -31,6 +33,7 @@ import aboutDataVi from '@/i18n/vi/aboutData.json';
 const en = {
   nav: navEn,
   hero: heroEn,
+  experience: experienceEn,
   projects: projectsEn,
   skills: skillsEn,
   about: aboutEn,
@@ -45,6 +48,7 @@ const en = {
 const vi = {
   nav: navVi,
   hero: heroVi,
+  experience: experienceVi,
   projects: projectsVi,
   skills: skillsVi,
   about: aboutVi,

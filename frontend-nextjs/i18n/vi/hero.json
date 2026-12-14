@@ -1,10 +1,10 @@
 {
-    "status": "Sẵn sàng thực tập",
+    "status": "Sẵn sàng vị trí Fresher / Junior PM",
     "greeting": "Xin chào, mình là",
-    "role": "Lập trình viên Fullstack - Tối ưu Hệ thống \u0026 Tích hợp AI",
+    "role": "Fresher / Junior IT Project Manager · Nền tảng Kỹ thuật Phần mềm",
     "gpa": "GPA 3.34 / 4.0",
-    "university": "HUTECH - Kỹ thuật Phần mềm - Năm 4",
-    "description": "Sinh viên năm 4 Kỹ thuật Phần mềm tại HUTECH. Mình đam mê xây dựng các hệ thống web tối ưu và tích hợp AI. Kinh nghiệm của mình trải dài từ xử lý real-time với Redis, xây dựng RAG pipeline, cho đến thiết kế AI Worker độc lập và tìm kiếm vector (pgvector, ChromaDB).",
+    "university": "HUTECH - Kỹ thuật Phần mềm (2022 – 2026)",
+    "description": "Sinh viên Kỹ thuật Phần mềm tại HUTECH với kinh nghiệm thực tập vị trí IT Project Management tại Digityze Asia cùng nền tảng thực hiện các dự án Fullstack và AI. Tập trung kết nối khách hàng, BA và đội ngũ Dev để đảm bảo tiến độ và phạm vi dự án.",
     "viewProjects": "Xem dự án",
     "getInTouch": "Liên hệ",
     "openToWork": "open_to_work"
