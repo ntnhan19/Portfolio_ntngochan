@@ -118,8 +118,6 @@ export const profile = {
   avatar: `${BASE_PATH}/images/avatar.jpg`,
   avatar_hero: `${BASE_PATH}/images/ava_hero.jpg`,
   avatar_about: `${BASE_PATH}/images/ava_about.jpg`,
-  mascot_directions: `${BASE_PATH}/mascots/han-directions.webp`,
-  mascot_reactions: `${BASE_PATH}/mascots/han-reactions.webp`,
 };
 
 // ─── WORK EXPERIENCE ──────────────────────────────────────

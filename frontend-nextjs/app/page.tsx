@@ -1,7 +1,5 @@
 'use client';
 
-import { Mascot } from '@/src/components/ui/Mascot';
-
 import { profile, experiences, projects, certificates, coreStackSkills, homepageSkillGroups, devopsSkillGroup } from '@/data';
 import { ExperienceList } from '@/src/components/experience/ExperienceList';
 import { ProjectCard } from '@/src/components/projects/ProjectCard';
@@ -259,14 +257,14 @@ export default function Portfolio() {
               </motion.div>
             </motion.div>
 
-            {/* ── RIGHT: Photo + Mascot ── */}
+            {/* ── RIGHT: Photo ── */}
             <motion.div
               initial={{ opacity: 0, y: 24 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.7, delay: 0.15, ease: [0.22, 1, 0.36, 1] }}
               className="hidden lg:block"
             >
-              <div className="relative flex flex-col items-center md:items-end gap-4">
+              <div className="relative flex flex-col items-center md:items-end">
                 <div className="relative overflow-visible w-full aspect-[4/5] max-h-[500px] rounded-2xl border border-slate-200 dark:border-slate-800"
                   style={{ background: 'var(--surface-raised)' }}>
                   <img
@@ -287,19 +285,6 @@ export default function Portfolio() {
                       {t('hero.openToWork')}
                     </span>
                   </div>
-                </div>
-
-                {/* Interactive mascot — follows cursor, reacts on click */}
-                <div className="flex flex-col items-center gap-1 mt-6">
-                  <Mascot
-                    directions={profile.mascot_directions}
-                    reactions={profile.mascot_reactions}
-                    size={140}
-                    label="Han's chibi mascot"
-                  />
-                  <p style={{ fontSize: '0.65rem', color: 'var(--text-muted)', fontFamily: 'var(--font-mono)', letterSpacing: '0.08em' }}>
-                    click me ✌️
-                  </p>
                 </div>
               </div>
             </motion.div>
